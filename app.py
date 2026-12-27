@@ -581,9 +581,9 @@ with tab_auditor:
     st.divider()
     g1, g2 = st.columns(2)
     with g1:
-        st.plotly_chart(build_fig1(df_filtered), use_container_width=True)
+        st.plotly_chart(build_fig1(df_filtered), use_container_width=True, key="fig1_auditor")
     with g2:
-        st.plotly_chart(build_fig2(df_filtered), use_container_width=True)
+        st.plotly_chart(build_fig2(df_filtered), use_container_width=True, key="fig2_auditor")
 
     st.divider()
     st.subheader("Daftar Prioritas Verifikasi (Audit)")
@@ -607,7 +607,7 @@ with tab_ppk:
     )
 
     st.divider()
-    st.plotly_chart(build_fig3(df_filtered), use_container_width=True)
+    st.plotly_chart(build_fig3(df_filtered), use_container_width=True, key="fig3_ppk")
 
     st.divider()
     st.subheader("Daftar Produk Perlu Negosiasi & Cek Harga Pasar")
@@ -634,9 +634,9 @@ with tab_lkpp:
     st.divider()
     g4, g2 = st.columns(2)
     with g4:
-        st.plotly_chart(build_fig4(df_filtered), use_container_width=True)
+        st.plotly_chart(build_fig4(df_filtered), use_container_width=True, key="fig4_lkpp")
     with g2:
-        st.plotly_chart(build_fig2(df_filtered), use_container_width=True)
+        st.plotly_chart(build_fig2(df_filtered), use_container_width=True, key="fig2_lkpp")
 
     st.divider()
     st.subheader("Daftar Prioritas Kurasi & Penambahan Penyedia (Pasar Tipis)")
